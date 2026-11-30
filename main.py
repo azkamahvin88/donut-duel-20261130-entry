@@ -17,7 +17,7 @@ DOUGH (baker's % of flour): flour 1,000 g; warm milk 450 ml (45%); instant yeast
 4. Proof 60-90 min at 28C until doubled. Roll 1.5 cm, cut 8 cm rings, rest 30 min until puffy.
 5. Fry 170-175C, 60-90 sec a side, deep gold. Drain on a rack.
 
-TOPPINGS: (a) Vanilla glaze: 150 g icing sugar + 3 tbsp milk + 1 tsp vanilla; dip warm donuts. (b) Cinnamon sugar: 100 g sugar + 2 tsp cinnamon; toss hot donuts.
+TOPPINGS: (a) Vanilla glaze: 150 g icing sugar + 3 tbsp milk + 1 tsp vanilla; dip warm donuts. (b) Cat-poop choc: pipe 120 g melted dark choc in poop swirls.
 
 TIPS: 1) Oil 170-175C - cooler soaks grease, hotter browns raw centres. 2) Don't over-proof: puffy, not collapsed - over-proofed donuts drink oil. 3) Never skip the rest: strong flour turns tough without it.
 """
